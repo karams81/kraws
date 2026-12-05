@@ -1,4 +1,20 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/jpg/5e58eec2755b6a3d93f19e14bf08aa60.jpg" group-title="Dram | Komedi", The Gallerist (2026) - Dublaj
+#EXTVLCOPT:http-referrer=https://twitter.com/
+#EXTVLCOPT:http-user-agent=googleusercontent
+https://load.prectv63.lol/hls/5/cdn4644/uVm66vVjOm1Vf3YrrnfV6MPgm87ZHA92Y5mB6AKH.mp4/index.m3u8
+#EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/jpg/8d9055ac618ac4c2f5db01fa81c11dc4.jpg" group-title="Korku | Yerli Dizi / Film", Alamet-i Kıyamet (2016) - Dublaj
+#EXTVLCOPT:http-referrer=https://twitter.com/
+#EXTVLCOPT:http-user-agent=googleusercontent
+https://load.prectv63.lol/hls/5/cdn4644/8928fTBBSrQx9fPnYQRIutaF8JJQpcvItQCXkquM.mp4/index.m3u8
+#EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/jpg/0e896ccaae598e3a92bc0d0ddf170f57.jpg" group-title="Komedi | Romantik | Türkçe Altyazı | Netflix", Çılgın Feminist Sevgilim (2026) - Dublaj
+#EXTVLCOPT:http-referrer=https://twitter.com/
+#EXTVLCOPT:http-user-agent=googleusercontent
+https://load.prectv63.lol/hls/5/cdn4644/09477f32fd8b20a8ed7fd6772270f6c6c7190225.mp4/index.m3u8
+#EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/jpg/7c6abecbbe60c14a962418712246087b.jpg" group-title="Dram | Gerilim", Sırlar - Secrets (2026) - Dublaj
+#EXTVLCOPT:http-referrer=https://twitter.com/
+#EXTVLCOPT:http-user-agent=googleusercontent
+https://load.prectv63.lol/hls/5/cdn4644/zslok0nh9sw3hWDl9vaHFAHZeucdJtyiwDIQN3Fc.mp4/index.m3u8
 #EXTINF:-1 tvg-logo="https://a.psrectv80.xyz/uploads/jpg/894b2fe3898fdcafaaa9b17556cbc2d2.jpg" group-title="Komedi | Romantik | Fantastik", En Uzun Noel (2026) - Dublaj
 #EXTVLCOPT:http-referrer=https://twitter.com/
 #EXTVLCOPT:http-user-agent=googleusercontent
